@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black">
+
+    <androidx.camera.view.PreviewView
+        android:id="@+id/preview"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="center" />
+
+    <View android:id="@+id/maskTop"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_gravity="top" android:background="@color/black" />
+
+    <View android:id="@+id/maskBot"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_gravity="bottom" android:background="@color/black" />
+
+    <com.photon.camera.GridOverlayView
+        android:id="@+id/gridOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <com.photon.camera.FocusView
+        android:id="@+id/focusView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <LinearLayout
+        android:id="@+id/topBar"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_gravity="top"
+        android:layout_marginTop="26dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp">
+
+        <ImageButton android:id="@+id/btnFlash"
+            android:layout_width="36dp" android:layout_height="36dp"
+            android:background="@drawable/bg_pill" android:padding="8dp"
+            android:scaleType="fitCenter" android:src="@drawable/ic_flash_off"
+            android:contentDescription="Flash" />
+
+        <Space android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+
+        <ImageButton android:id="@+id/btnChevron"
+            android:layout_width="36dp" android:layout_height="36dp"
+            android:background="@drawable/bg_pill" android:padding="8dp"
+            android:scaleType="fitCenter" android:src="@drawable/ic_chevron"
+            android:contentDescription="More" />
+
+        <Space android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+
+        <ImageButton android:id="@+id/btnLive"
+            android:layout_width="36dp" android:layout_height="36dp"
+            android:background="@drawable/bg_pill" android:padding="8dp"
+            android:scaleType="fitCenter" android:src="@drawable/ic_live"
+            android:contentDescription="Burst" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/extraRow"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_gravity="top"
+        android:layout_marginTop="76dp"
+        android:background="@color/scrim"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingLeft="10dp"
+        android:paddingRight="10dp"
+        android:visibility="gone">
+
+        <Button android:id="@+id/xFlash" style="?android:attr/borderlessButtonStyle"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:text="OFF" android:textColor="@color/muted" android:textSize="11sp" />
+        <Button android:id="@+id/xTimer" style="?android:attr/borderlessButtonStyle"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:text="0s" android:textColor="@color/muted" android:textSize="11sp" />
+        <Button android:id="@+id/xAspect" style="?android:attr/borderlessButtonStyle"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:text="4:3" android:textColor="@color/muted" android:textSize="11sp" />
+        <Button android:id="@+id/xStyle" style="?android:attr/borderlessButtonStyle"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:text="STYLE" android:textColor="@color/muted" android:textSize="11sp" />
+        <Button android:id="@+id/xGrid" style="?android:attr/borderlessButtonStyle"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:text="GRID" android:textColor="@color/muted" android:textSize="11sp" />
+        <Button android:id="@+id/xPro" style="?android:attr/borderlessButtonStyle"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:text="PRO" android:textColor="@color/muted" android:textSize="11sp" />
+    </LinearLayout>
+
+    <TextView android:id="@+id/recTimer"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="top|center_horizontal" android:layout_marginTop="30dp"
+        android:background="@drawable/bg_rec" android:paddingLeft="12dp" android:paddingRight="12dp"
+        android:paddingTop="4dp" android:paddingBottom="4dp"
+        android:text="00:00" android:textColor="@color/white" android:textSize="12sp"
+        android:visibility="gone" />
+
+    <LinearLayout android:id="@+id/proRow"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_gravity="bottom" android:layout_marginBottom="188dp"
+        android:background="@color/scrim" android:orientation="horizontal"
+        android:paddingTop="6dp" android:paddingBottom="6dp" android:visibility="gone" />
+
+    <TextView android:id="@+id/countdown"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="center" android:text="3"
+        android:textColor="@color/accent" android:textSize="86sp"
+        android:visibility="gone" />
+
+    <com.photon.camera.ZoomBarView
+        android:id="@+id/zoomBar"
+        android:layout_width="match_parent"
+        android:layout_height="42dp"
+        android:layout_gravity="bottom"
+        android:layout_marginBottom="146dp" />
+
+    <com.photon.camera.ModeStripView
+        android:id="@+id/modeStrip"
+        android:layout_width="match_parent"
+        android:layout_height="34dp"
+        android:layout_gravity="bottom"
+        android:layout_marginBottom="112dp" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="104dp"
+        android:layout_gravity="bottom"
+        android:paddingLeft="30dp"
+        android:paddingRight="30dp">
+
+        <ImageView android:id="@+id/thumb"
+            android:layout_width="46dp" android:layout_height="46dp"
+            android:layout_gravity="start|center_vertical"
+            android:background="@color/surface" android:scaleType="centerCrop"
+            android:contentDescription="@string/gallery" />
+
+        <com.photon.camera.ShutterView
+            android:id="@+id/shutter"
+            android:layout_width="74dp" android:layout_height="74dp"
+            android:layout_gravity="center" />
+
+        <ImageButton android:id="@+id/btnFlip"
+            android:layout_width="46dp" android:layout_height="46dp"
+            android:layout_gravity="end|center_vertical"
+            android:background="@drawable/bg_pill" android:padding="11dp"
+            android:scaleType="fitCenter" android:src="@drawable/ic_flip"
+            android:contentDescription="Flip" />
+    </FrameLayout>
+
+    <View android:id="@+id/flashFx"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:alpha="0" android:background="@color/white" />
+</FrameLayout>

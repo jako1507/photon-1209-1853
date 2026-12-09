@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:background="@drawable/bg_sheet" android:orientation="vertical"
+    android:paddingLeft="20dp" android:paddingRight="20dp" android:paddingTop="18dp" android:paddingBottom="24dp">
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="@string/pro_title" android:textColor="@color/accent"
+        android:textSize="13sp" android:textStyle="bold" android:paddingBottom="14dp" />
+
+    <TextView android:id="@+id/pIsoLabel" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="ISO 200" android:textColor="@color/white" android:textSize="12sp" />
+    <SeekBar android:id="@+id/pIso" android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+    <TextView android:id="@+id/pShLabel" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Shutter 1/120" android:textColor="@color/white" android:textSize="12sp" android:paddingTop="8dp" />
+    <SeekBar android:id="@+id/pSh" android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+    <TextView android:id="@+id/pWbLabel" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="WB 5200K" android:textColor="@color/white" android:textSize="12sp" android:paddingTop="8dp" />
+    <SeekBar android:id="@+id/pWb" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:max="55" android:progress="27" />
+
+    <TextView android:id="@+id/pEvLabel" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="EV 0.0" android:textColor="@color/white" android:textSize="12sp" android:paddingTop="8dp" />
+    <SeekBar android:id="@+id/pEv" android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+    <TextView android:id="@+id/pFcLabel" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Focus AF" android:textColor="@color/white" android:textSize="12sp" android:paddingTop="8dp" />
+    <SeekBar android:id="@+id/pFc" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:max="100" android:progress="0" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:paddingTop="16dp">
+        <Button android:id="@+id/pReset" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="@string/reset" />
+        <Button android:id="@+id/pClose" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="@string/close" />
+    </LinearLayout>
+</LinearLayout>

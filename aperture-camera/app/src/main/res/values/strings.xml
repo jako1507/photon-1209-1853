@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Photon</string>
+    <string name="mode_night">TUN</string>
+    <string name="mode_portrait">PORTRET</string>
+    <string name="mode_photo">FOTO</string>
+    <string name="mode_video">VIDEO</string>
+    <string name="mode_pro">PRO</string>
+    <string name="perm_camera">Kamera ruxsati kerak</string>
+    <string name="gallery">Galereya</string>
+    <string name="pro_title">Qo\'lda boshqaruv</string>
+    <string name="reset">Tiklash</string>
+    <string name="close">Yopish</string>
+    <string name="share">Ulashish</string>
+    <string name="delete">O\'chirish</string>
+    <string name="empty_gallery">Hali kadr yo\'q</string>
+</resources>
